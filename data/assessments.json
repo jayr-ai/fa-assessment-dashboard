@@ -467,12 +467,12 @@
     "id": "matt-sheehy",
     "name": "matt sheehy 🚀",
     "email": "sheehymatt164@gmail.com",
-    "overallRating": "MASTERY IN MOTION",
-    "overallRemarks": "You are not there yet. Go back, do the work, and re-sit.",
+    "overallRating": "PASS",
+    "overallRemarks": "You have earned your place. Keep refining.",
     "callIQScore": 100,
     "totalQuizScore": 95,
-    "rolePlayScore": null,
-    "overallScore": 48,
+    "rolePlayScore": 70,
+    "overallScore": 83,
     "accountProvisioned": true,
     "cards": {
       "callIQ": {
@@ -486,8 +486,8 @@
         "isPlaceholder": false
       },
       "rolePlayProficiency": {
-        "rating": null,
-        "remarks": null,
+        "rating": "PASS",
+        "remarks": "The foundation is there. Gaps to close, but you've earned your place.",
         "isPlaceholder": false
       }
     }
